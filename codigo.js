@@ -17,10 +17,6 @@ const ropa = {
         "nombre": "Botin prusiano",
         "precio": 86000
     },
-    "SIN_COD_4": {
-        "nombre": "844134011",
-        "precio": 20500
-    },
     "3": {
         "nombre": "varios",
         "precio": 27300
